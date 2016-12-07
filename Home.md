@@ -41,6 +41,6 @@
 3. Descripción de los casos de uso:
 https://docs.google.com/document/d/1-CDqZS1Jee9TQpMlJtM61EYrLQF_JXoqsciKEsYOwHU/edit
 
-4. Documentos de análisis:
+4. Documentos de análisis: https://github.com/SystemColegas/DGT_bueno/wiki/Documentos-de-an%C3%A1lisis
 
 Gestion de la configuracion del proyecto: https://docs.google.com/document/d/1cWjiRmgKZCgg-6nx_PJTm5R4zwsWvqyiNl1QmRWrvEQ/edit?usp=sharing
