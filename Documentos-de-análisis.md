@@ -1,3 +1,6 @@
+Especificación de Requisitos Software (ERS):
+https://docs.google.com/document/d/1i7P3X_1aR84dI6kGnNLDFYforZCrMiorA7TxJSCI1rY/edit?usp=sharing
+
 Proyecto de Visual Paradigm:
 https://drive.google.com/file/d/0BzLkD0pKcAqFeEwwMFhMNWgzTFk/view?usp=sharing
 
