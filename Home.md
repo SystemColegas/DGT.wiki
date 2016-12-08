@@ -1,9 +1,7 @@
 ###  Bienvenidos a la wiki del proyecto DGT de la empresa SystemColegas
 
 
-1. Planificación:
-
-        Agenda de la planificación:[Planificacion](               https://docs.google.com/spreadsheets/d/17a0Rvegs4AV-T6jBV8DELzjoWul9Tzq3vm5EFn0IuBA/edit?usp=sharing)
+1. Agenda de la planificación:[Planificacion](https://docs.google.com/spreadsheets/d/17a0Rvegs4AV-T6jBV8DELzjoWul9Tzq3vm5EFn0IuBA/edit?usp=sharing)
 
 
 2. Descripción de los casos de uso: [Casos de Uso](https://docs.google.com/document/d/1-CDqZS1Jee9TQpMlJtM61EYrLQF_JXoqsciKEsYOwHU/edit)
