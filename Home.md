@@ -7,11 +7,11 @@
                https://docs.google.com/spreadsheets/d/17a0Rvegs4AV-T6jBV8DELzjoWul9Tzq3vm5EFn0IuBA/edit?usp=sharing
 
 
-
-
 2. Descripción de los casos de uso:
 https://docs.google.com/document/d/1-CDqZS1Jee9TQpMlJtM61EYrLQF_JXoqsciKEsYOwHU/edit
 
 3. Documentos de análisis: https://github.com/SystemColegas/DGT_bueno/wiki/Documentos-de-an%C3%A1lisis
 
-4. Gestion de la configuracion del proyecto: https://docs.google.com/document/d/1cWjiRmgKZCgg-           6nx_PJTm5R4zwsWvqyiNl1QmRWrvEQ/edit?usp=sharing
+4. Gestion de la configuracion del proyecto:
+ https://docs.google.com/document/d/1cWjiRmgKZCgg-6nx_PJTm5R4zwsWvqyiNl1QmRWrvEQ/edit?usp=sharing
+                                     
