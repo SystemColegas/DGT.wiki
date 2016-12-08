@@ -37,6 +37,9 @@
      
       Acta reunion 06-12-2016
   https://docs.google.com/document/d/1tyx3VZeYsTrRX5X2wXzuxSTAf3ub0C9iQ0Qj6LJXwjM/edit?usp=sharing
+      
+      Acta reunion 07-12-2016
+   https://docs.google.com/document/d/1HvdIVhaie5sxQRlgxKt3BtuYpsBBZcRoKvRHqYp9V74/edit?usp=sharing
 
 3. Descripción de los casos de uso:
 https://docs.google.com/document/d/1-CDqZS1Jee9TQpMlJtM61EYrLQF_JXoqsciKEsYOwHU/edit
