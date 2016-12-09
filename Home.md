@@ -13,4 +13,6 @@
 
 5. Manual de Usuario: [Manual de Usuario](https://docs.google.com/document/d/1Ixsoa7uA672SUle2kZj6JO3-q0iLAFQMXy_pXfLBYDc/edit?usp=sharing)
 
+6. Documentación del proyecto: [Documentación del Proyecto]( https://docs.google.com/document/d/1zKNdRXWmqi2GtpqhxjFUdgOuGkDj3wCLUwAEYo9bYwY/edit?usp=sharing)
+
                                      
