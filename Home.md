@@ -15,4 +15,6 @@
 
 6. Documentación del proyecto: [Documentación del Proyecto]( https://docs.google.com/document/d/1zKNdRXWmqi2GtpqhxjFUdgOuGkDj3wCLUwAEYo9bYwY/edit?usp=sharing)
 
+7. Recopilación de errores: [RecopilaciónErrores](https://docs.google.com/document/d/1euxz-wErp84QjRHhcPIV_2MTuI2JClizzDA21SYU-tk/edit?usp=sharing)
+
                                      
