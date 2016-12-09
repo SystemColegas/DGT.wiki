@@ -16,12 +16,11 @@ Acta Reunion 17-11-2016: https://docs.google.com/document/d/1l8cssnDze7gr4nSirqx
 
 Acta Reunion 21-11-2016: https://docs.google.com/document/d/1znOtqrMdUcd1cRoyZdOnl0EKEejR_zCNxDQ50P8d7lI/edit?usp=sharing
 
-Acta Reunion 22- 11- 2016 https://docs.google.com/document/d/1naM0zCBf6CEJSnMpVa50wAWh2ZhvvqZ9NuD8sEOpsD4/edit?usp=sharing
+Acta Reunion 22-11-2016 https://docs.google.com/document/d/1naM0zCBf6CEJSnMpVa50wAWh2ZhvvqZ9NuD8sEOpsD4/edit?usp=sharing
 
 Acta Reunion 02-12-2016 https://docs.google.com/document/d/1caAcyMsJB3BNLQ584X8XJNwbgFcQqRn8lPZojUB1U9I/edit?usp=sharing
 
-Acta reunion 05-12-2016
-https://docs.google.com/document/d/1GMP1mUJZIZcykU2aVXJu3nNt4nNBUakevVHAQkzGu8A/edit?usp=sharing
+Acta reunion 05-12-2016 https://docs.google.com/document/d/1GMP1mUJZIZcykU2aVXJu3nNt4nNBUakevVHAQkzGu8A/edit?usp=sharing
 
 Acta reunion 06-12-2016
 https://docs.google.com/document/d/1tyx3VZeYsTrRX5X2wXzuxSTAf3ub0C9iQ0Qj6LJXwjM/edit?usp=sharing
