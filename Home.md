@@ -11,5 +11,6 @@
 4. Gestion de la configuracion del proyecto:
 [GestionConfiguracionProyecto]( https://docs.google.com/document/d/1cWjiRmgKZCgg-6nx_PJTm5R4zwsWvqyiNl1QmRWrvEQ/edit?usp=sharing)
 
+5. Manual de Usuario: [Manual de Usuario](https://docs.google.com/document/d/1Ixsoa7uA672SUle2kZj6JO3-q0iLAFQMXy_pXfLBYDc/edit?usp=sharing)
 
                                      
