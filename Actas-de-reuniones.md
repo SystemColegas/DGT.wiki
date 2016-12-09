@@ -28,3 +28,6 @@ https://docs.google.com/document/d/1tyx3VZeYsTrRX5X2wXzuxSTAf3ub0C9iQ0Qj6LJXwjM/
 
 Acta reunion 07-12-2016
 https://docs.google.com/document/d/1HvdIVhaie5sxQRlgxKt3BtuYpsBBZcRoKvRHqYp9V74/edit?usp=sharing
+
+Acta reunión 09-12-2016
+https://docs.google.com/document/d/11XTCJHMAgzoSwsppd-B4z5qVgU1Ddpli_oiWLylsE1I/edit?usp=sharing
