@@ -17,4 +17,5 @@
 
 7. Recopilación de errores: [RecopilaciónErrores](https://docs.google.com/document/d/1euxz-wErp84QjRHhcPIV_2MTuI2JClizzDA21SYU-tk/edit?usp=sharing)
 
+8- Imputacion de horas: [Horas Reales del proyecto](https://docs.google.com/spreadsheets/d/1EoiWcYjM-m2E9uX78WcpvurYS8zLceBWoNokWTWIGl4/edit?usp=sharing)
                                      
